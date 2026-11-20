@@ -14,7 +14,7 @@ const PORTFOLIO = {
     username:       "glodo641",
     role:           "BTS Cloud Computing Student",
     school:         "Lycée Guillaume Kroll",
-    email:          "donovanglodt@gmail.com",
+    email:          "donovanglodt@protonmail.com",
     github:         "https://github.com/glodo641",
     githubDisplay:  "github.com/glodo641",
     linkedin:       "https://linkedin.com/in/donovan-glodt-251281389",
