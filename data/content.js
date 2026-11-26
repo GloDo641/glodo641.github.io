@@ -154,6 +154,31 @@ const PORTFOLIO = {
       featured:         true
     },
     {
+      id:               "homelab",
+      title:            "HomeLab - Self-built TrueNAS server in a home rack",
+      description:      "The documentation of my homelab: a self-built NAS in a server rack at home, and the services that it runs.",
+      fullDescription:  "This project is the documentation of my homelab. It is a server rack at home, with a self-built NAS and a 1U server that was a gift. \n" +
+                        "The project started as a new use for an old desktop. The board had a proprietary power connector that no retail PSU can power, so it became a new build. \n\n" +
+                        "The NAS runs TrueNAS Scale, with three 4 TB drives in RAIDZ1. These services run as containers on the NAS: \n" +
+                        "- Jellyfin, the media server \n" +
+                        "- Caddy, which gives the internal services real HTTPS certificates \n" +
+                        "- Forgejo, my own git server \n" +
+                        "- Homepage, a dashboard for all the services \n" +
+                        "A Raspberry Pi runs Pi-hole, the DNS filter for the full network. Tailscale gives remote access, and no inbound port is open on the router. A UPS protects the rack from power cuts. \n\n" +
+                        "The documentation records each decision with its reason, and what broke. It has the hardware, a build log with dates for each phase, and a runbook for each service. \n" +
+                        "The build is in phase 2: media and self-hosted services. The repository is public on GitHub.",
+      reflection:       null,   // written by Donovan when the build is complete
+      image:            "../images/truenas-logo.svg",
+      images:           null,
+      tech:             ["TrueNAS", "Docker", "Linux", "Personal Project"],
+      extraTech:        ["ZFS", "Server Hardware", "Caddy", "Pi-hole", "Tailscale", "Forgejo", "Jellyfin", "Documentation"],
+      link:             "https://github.com/Red4Luigi/HomeLab",
+      linkLabel:        "View on GitHub",
+      status:           "wip",
+      date:             "26/07/2026",
+      featured:         true
+    },
+    {
       id:               "proxmox-vmware-snapshots-template",
       title:            "Installation of Proxmox and VMWare - Specialisation : Snapshots & Templates",
       description:      "Documentation of Proxmox and VMWare installation, features and how to use them. Our specialisation was about both hypervisors snapshots and VM templates functions.",

@@ -14,6 +14,16 @@ function el(tag, cls, text) {
   return e;
 }
 
+// Button content for a project link: an external-link icon for web
+// addresses (e.g. a GitHub repository), a download arrow for files.
+function linkHTML(url, label) {
+  const isExternal = /^https?:\/\//i.test(url);
+  const icon = isExternal
+    ? '<i class="fa-solid fa-arrow-up-right-from-square"></i>'
+    : '<span>&#8595;</span>';
+  return `${icon} ${label || (isExternal ? 'Open' : 'Download')}`;
+}
+
 /* ── NAV ─────────────────────────────────────────────────── */
 
 function buildNav() {
@@ -141,12 +151,14 @@ function buildModal() {
   modalDownload = document.createElement('a');
   modalDownload.className = 'project-link';
   modalDownload.target    = '_blank';
+  modalDownload.rel       = 'noopener';
   downloads.appendChild(modalDownload);
 
   // Secondary download — only shown inside the modal (e.g. a presentation)
   modalDownload2 = document.createElement('a');
   modalDownload2.className = 'project-link';
   modalDownload2.target    = '_blank';
+  modalDownload2.rel       = 'noopener';
   downloads.appendChild(modalDownload2);
 
   right.appendChild(downloads);
@@ -372,7 +384,7 @@ function openModal(proj) {
   // Download button
   if (proj.link) {
     modalDownload.href        = proj.link;
-    modalDownload.innerHTML   = `<span>&#8595;</span> ${proj.linkLabel || 'Download'}`;
+    modalDownload.innerHTML   = linkHTML(proj.link, proj.linkLabel);
     modalDownload.style.display = '';
   } else {
     modalDownload.style.display = 'none';
@@ -381,7 +393,7 @@ function openModal(proj) {
   // Secondary download button (modal only) — e.g. "Download Presentation"
   if (proj.secondaryLink) {
     modalDownload2.href        = proj.secondaryLink;
-    modalDownload2.innerHTML   = `<span>&#8595;</span> ${proj.secondaryLinkLabel || 'Download'}`;
+    modalDownload2.innerHTML   = linkHTML(proj.secondaryLink, proj.secondaryLinkLabel);
     modalDownload2.style.display = '';
   } else {
     modalDownload2.style.display = 'none';
@@ -460,7 +472,8 @@ function renderRows(projects) {
       a.href      = proj.link;
       a.target    = '_blank';
       a.className = 'project-link';
-      a.innerHTML = `<span>&#8595;</span> ${proj.linkLabel || 'Download'}`;
+      a.rel       = 'noopener';
+      a.innerHTML = linkHTML(proj.link, proj.linkLabel);
       // Prevent row click from firing when the link is clicked
       a.addEventListener('click', e => e.stopPropagation());
       right.appendChild(a);
