@@ -131,18 +131,18 @@ const PORTFOLIO = {
       id:               "minicfl-azure-project",
       title:            "Azure deployment and resource management - MiniCFL Application",
       description:      "A project where we utilise what we learnt during our AZ-104 training and create a real application within Azure.",
-      fullDescription:  "This project involved using Azure resources to create a web application with access to a database \n" +
-                        "It's primary purpose was to demonstrate our skills in Azure and how we've grown in its usage. \n" +
-                        "My teams project was a small simulation of a train going from one station to another and display its arrival times and possible delays. \n" +
-                        "For this we used a VM running a database with an App service created out of a Azure Contair Registry image to make the database. The updates for the train were done using Azure functions. \n" +
+      fullDescription:  "This project involved using Azure resources to create a web application with access to a database. \n" +
+                        "Its primary purpose was to demonstrate our skills in Azure and how we've grown in its usage. \n" +
+                        "My team's project was a small simulation of a train going from one station to another and displaying its arrival times and possible delays. \n" +
+                        "For this we used a VM running a database with an App service created out of an Azure Container Registry image to make the database. The updates for the train were done using Azure functions. \n" +
                         "Alongside, we created policies, groups, RBAC assignments, budgets and used monitoring resources to demonstrate further our knowledge of Azure. \n\n" +
-                        "The GitHub is private which container the image for the ACR, so I can't show it here. \n" +
+                        "The GitHub repository which contains the image for the ACR is private, so I can't show it here. \n" +
                         "The app is accessible with this link: \n " +
                         "<a href='https://app-minicfl-web-dev-dwb4h6cnahghd2cs.francecentral-01.azurewebsites.net/' target='_blank' rel='noopener'>Here</a> \n" +
-                        "(May not be accessible if the app has been shut off to save on costs)^\n" +
+                        "(May not be accessible if the app has been shut off to save on costs)\n" +
                         "The final grade is yet to be given.",
-      reflection:       "This project, despite needing to be done within a short time, went really well, some issues arose where we needed to solve ourselves using what we learnt. \n" +
-                        "Overall this project really demonstrates my knowledge and usage of Azure. It also shows how I can further improve on my skills within Cloud area.",
+      reflection:       "This project, despite needing to be done within a short time, went really well, some issues arose which we needed to solve ourselves using what we learnt. \n" +
+                        "Overall this project really demonstrates my knowledge and usage of Azure. It also shows how I can further improve on my skills within the Cloud area.",
       image:            "../images/Azure-logo.png",
       images:           { folder : "../images/project-minicfl", ext : "png"},   // e.g. { folder: "../images/minicfl", ext: "png" }
       tech:             ["Microsoft Azure", "Web application", "Databases", "School Project"],
@@ -181,13 +181,13 @@ const PORTFOLIO = {
     {
       id:               "proxmox-vmware-snapshots-template",
       title:            "Installation of Proxmox and VMWare - Specialisation : Snapshots & Templates",
-      description:      "Documentation of Proxmox and VMWare installation, features and how to use them. Our specialisation was about both hypervisors snapshots and VM templates functions.",
+      description:      "Documentation of Proxmox and VMWare installation, features and how to use them. Our specialisation was about both hypervisors' snapshot and VM template functions.",
       fullDescription:  "This project involved setting up a VMWare server with a vSphere client and Proxmox Server. \n" +
-                        "We documented important features, like surrounding the setting up of VMs, backing them up, migrating them. \n" +
+                        "We documented important features, like the setting up of VMs, backing them up and migrating them. \n" +
                         "Our specialisation was that of snapshots and VM templates and using them in detail with further documentation. \n" +
-                        "At the end a presentation was given to demonstrate the usage of these specialisation and presenting how they worked underneath. \n\n" +
+                        "At the end a presentation was given to demonstrate the usage of these specialisations and presenting how they worked underneath. \n\n" +
                         "The final grade is yet to be given.",
-      reflection:       "This project was very good and taught me much about how to use Hypervisors with it's different features and how to manage VMs with a type 1 hypervisor." +
+      reflection:       "This project was very good and taught me much about how to use Hypervisors with its different features and how to manage VMs with a type 1 hypervisor. " +
                         "I'm quite satisfied with the outcome, however some internal complications made it a bit more stressful.",
       image:            "../images/Proxmox_VMWare.png",
       images:           null,
@@ -211,7 +211,7 @@ const PORTFOLIO = {
                         "The server was then configured to run Rockstor NAS system, which provides a web interface for managing storage and RAID configurations. \n" +
                         "The project was documented in a report and a presentation was given to demonstrate the software RAID configuration and the Rockstor NAS system. \n\n" +
                         "Final Grade : 16/20",
-      reflection:       "This project was an amazing learning experience. I learned a lot about server hardware, RAID configurations, and accessing storages over the network. " +
+      reflection:       "This project was an amazing learning experience. I learned a lot about server hardware, RAID configurations, and accessing storage over the network. " +
                         "I'm happy with the result and the knowledge I gained from this project.",
       image:            "../images/rockstor-logo.png",
       tech:             ["Server Hardware", "Server Configuration", "Linux", "School Project"],
@@ -249,9 +249,9 @@ const PORTFOLIO = {
       title:            "Relai pour la Vie : Spinning - Monitor frontend",
       description:      "A project for the \"Relai pour la vie\" for the LGK. We were responsible for creating the frontend for monitoring the spinning of the bikes, shown on the beamer and online leaderboard.",
       fullDescription:  "This project was a group project among our class, using all types of technologies, hardware, backend and administration. \n" +
-                        "The part I was responsible with another teammate was creating a frontend screen which showed the statistics of the bikes and which student is currently using which bike. \n" +
+                        "The part I was responsible for with another teammate was creating a frontend screen which showed the statistics of the bikes and which student is currently using which bike. \n" +
                         "This frontend was all using data from the backend given to us, using SvelteKit as framework for dynamic data.",
-      reflection:       "This project was very helpful for me to create distinctions between components of a web application like backend and frontend",
+      reflection:       "This project was very helpful for me to create distinctions between components of a web application like backend and frontend.",
       image:            "../images/SvelteKit-logo.png",
       tech:             ["Web Application", "SvelteKit", "School Project"],
       extraTech:        ["Front-End", "Framework", "GitHub"],
@@ -267,7 +267,7 @@ const PORTFOLIO = {
                         "Power Automate was used with the Steam API to retrieve data from the Steam platform. \n" +
                         "The data was stored within Dataverse for easy access and management. \n" +
                         "With the application you were able to view all your games in a list and progress of achievements, by clicking on a game you were able to view a list of achievements and their completion status. \n\n" +
-                        "The application isn't published due to limitations with the Power Apps environme          nts and slowness of the Power Automate flow.",
+                        "The application isn't published due to limitations with the Power Apps environments and slowness of the Power Automate flow.",
       reflection:       "This project was quite fun to work on with the Steam API, however it was frustrating trying to find a way to store the information in a way that was accessible with the resources provided. " +
                         "Overall I'm quite happy with the outcome but would rather not have to deal with Power Apps again.",
       image:            "../images/Powerapps-logo.png",
@@ -285,8 +285,8 @@ const PORTFOLIO = {
       fullDescription:  "This is a work in progress project that aims to create a web application that will allow users to host servers for a selection of games.\n\n" +
                         "The application will allow users to select a game, configure server settings, and deploy a server without needing to manage the services underneath.\n\n" +
                         "The application is being built using Linux Server, Docker, and a Web Application.\n\n" +
-                        "The current status of the project is still minimal progress, since I have made it more of a mission to secure my server and plan on how I want to host this application\n" +
-                        "It has more developed into a Home Lab project, since I want this server to also host my own applications for my own use and to try out new technologies.",
+                        "The current status of the project is still minimal progress, since I have made it more of a mission to secure my server and plan on how I want to host this application.\n" +
+                        "It has developed more into a Home Lab project, since I want this server to also host my own applications for my own use and to try out new technologies.",
       reflection:       null,
       image:            null,
       tech:             ["Linux", "Docker", "Web Application", "SvelteKit", "Personal Project"],
@@ -398,19 +398,19 @@ const PORTFOLIO = {
     speakers: [
       {
         name:        "Arnaud Charlier",
-        description: "Held courses and workshops on AWS and Well Architected Framework, showed us the main Elements within AWS and how they function",
+        description: "Held courses and workshops on AWS and the Well-Architected Framework, showed us the main elements within AWS and how they function.",
         learnings: [
-          "AWS' Well Architected Framework",
+          "AWS Well-Architected Framework",
           "How to manage S3 Buckets and other storage services",
           "AWS workshops to show how to create and manage VPCs, Subnets and gateways",
-          "Alot more services, like containers, monitoring and compute within AWS"
+          "A lot more services, like containers, monitoring and compute within AWS"
         ]   
       },
       {
         name:        "Xavier Nix",
         description: "Provided in-depth training on Microsoft Azure Fundamentals and guided our class through preparation for the AZ-900 certification exam. \n" + 
         "Covered one lecture for the PL-900 course about the Power Platform fundamentals. \n" +
-        "Held a week long session on PowerShell scripting and automation as part of the AZ-040 content.",
+        "Held a week-long session on PowerShell scripting and automation as part of the AZ-040 content.",
         learnings: [
           "Microsoft Azure core concepts and cloud service models",
           "AZ-900 certification exam structure and preparation",
@@ -454,15 +454,15 @@ const PORTFOLIO = {
         subjects: [
           {
             semester: "Semester 1",
-            highlights: "Highlight of this semester was learning the fundamentals of the cloud and its tools, additionally learning how to use Windows Server and Linux systems.\n" +
+            highlights: "The highlight of this semester was learning the fundamentals of the cloud and its tools, additionally learning how to use Windows Server and Linux systems.\n" +
             "We learnt about Cisco networking, computer hardware, how to present yourself professionally, and how to work on projects.\n" + 
             "Also we had some presentations and workshops to improve our soft skills for interviews in English."
           },
           {
             semester: "Semester 2",
-            highlights: "Highlight of this semester was working on physical servers and working on projects related to virtualization. Also more in depth knowledge into Cloud systems and actually using these tools we learnt about.\n" +
+            highlights: "The highlight of this semester was working on physical servers and working on projects related to virtualization. Also more in-depth knowledge of Cloud systems and actually using these tools we learnt about.\n" +
             "We're learning to be more hands-on and work with real hardware and software. \n" +
-            "Further we have gone a lot more in depth in Azure and Virtualisation with Proxmox and VMWare"
+            "Further we have gone a lot more in depth in Azure and Virtualisation with Proxmox and VMWare."
           }
           // add more semesters: { semester: "Semester 3", highlights: "..." }
         ]
