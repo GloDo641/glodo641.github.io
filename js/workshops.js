@@ -92,7 +92,7 @@ function buildCard(title, description, learnings, metaLines) {
   // Key learnings list
   if (learnings && learnings.length) {
     const wrap = el('div', 'wshop-learnings');
-    wrap.appendChild(el('div', 'wshop-learnings-label', 'Key Learnings'));
+    wrap.appendChild(el('div', 'wshop-learnings-label', 'Key learnings'));
     const ul = el('ul', 'wshop-learnings-list');
     learnings.forEach(item => ul.appendChild(el('li', '', item)));
     wrap.appendChild(ul);
@@ -117,7 +117,7 @@ function buildPage() {
   hero.appendChild(overlay);
 
   const heroInner = el('div', 'container page-hero-inner');
-  heroInner.appendChild(el('p',   'page-hero-label', 'External Experience'));
+  heroInner.appendChild(el('p',   'page-hero-label', 'External experience'));
   heroInner.appendChild(el('h1',  'page-hero-title', 'Workshops'));
   heroInner.appendChild(el('div', 'page-hero-rule'));
   heroInner.appendChild(el('p',   'page-hero-sub',   'Site visits, lectures & external talks'));
@@ -140,7 +140,7 @@ function buildPage() {
   // ── VISITS ────────────────────────────────────────────────
   if (visits && visits.length) {
     const sec = el('div', 'wshop-section');
-    sec.appendChild(sectionHeading('Places & Events', 'Visits'));
+    sec.appendChild(sectionHeading('Places & events', 'Visits'));
 
     const cards = el('div', 'wshop-cards');
     visits.forEach(v => {
@@ -160,7 +160,7 @@ function buildPage() {
 
   if (hasSpeakers || hasSmaller) {
     const sec = el('div', 'wshop-section');
-    sec.appendChild(sectionHeading('Guest Lectures', 'External Speakers'));
+    sec.appendChild(sectionHeading('Guest lectures', 'External speakers'));
 
     const cards = el('div', 'wshop-cards');
 
@@ -173,7 +173,7 @@ function buildPage() {
 
     // Smaller speakers — compact list under a sub-label
     if (hasSmaller) {
-      cards.appendChild(el('div', 'wshop-subsection-label', 'One-Session Lectures'));
+      cards.appendChild(el('div', 'wshop-subsection-label', 'One-session lectures'));
 
       const smallCard = el('div', 'wshop-small-card');
       const list      = el('div', 'wshop-small-list');

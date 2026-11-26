@@ -68,7 +68,7 @@ function buildNav() {
 
 const STATUS_MAP = {
   complete:  { cls: 'status-complete',  label: 'Complete'    },
-  wip:       { cls: 'status-wip',       label: 'In Progress' },
+  wip:       { cls: 'status-wip',       label: 'In progress' },
   cancelled: { cls: 'status-cancelled', label: 'Cancelled'   },
 };
 
@@ -545,7 +545,7 @@ function buildPage() {
   searchInput             = el('input', 'search-input');
   searchInput.id          = 'proj-search';
   searchInput.type        = 'text';
-  searchInput.placeholder = 'Search by name…';
+  searchInput.placeholder = 'Search';
   searchBar.appendChild(searchInput);
 
   const advBtn = el('button', 'btn-secondary adv-btn', 'Filters');

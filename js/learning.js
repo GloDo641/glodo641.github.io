@@ -88,7 +88,7 @@ function buildEduCard(edu) {
   // Semester highlights — collapsible
   if (edu.subjects && edu.subjects.length) {
     const wrap = el('div', 'lpath-subjects');
-    wrap.appendChild(el('div', 'lpath-block-label', 'Semester Highlights'));
+    wrap.appendChild(el('div', 'lpath-block-label', 'Semester highlights'));
 
     edu.subjects.forEach(sem => {
       const semWrap = el('div', 'lpath-semester');
@@ -140,7 +140,7 @@ function buildPage() {
   hero.appendChild(el('div', 'page-hero-overlay'));
 
   const heroInner = el('div', 'container page-hero-inner');
-  heroInner.appendChild(el('p',   'page-hero-label', 'Studies & Growth'));
+  heroInner.appendChild(el('p',   'page-hero-label', 'Studies & growth'));
   heroInner.appendChild(el('h1',  'page-hero-title', 'Learning Path'));
   heroInner.appendChild(el('div', 'page-hero-rule'));
   heroInner.appendChild(el('p',   'page-hero-sub',   'Education, courses & self-study'));
@@ -163,7 +163,7 @@ function buildPage() {
   // ── EDUCATION SECTION ─────────────────────────────────────
   if (education && education.length) {
     const sec = el('div', 'wshop-section');
-    sec.appendChild(sectionHeading('Formal Studies', 'Education'));
+    sec.appendChild(sectionHeading('Formal studies', 'Education'));
 
     const cards = el('div', 'wshop-cards');
     education.forEach(edu => cards.appendChild(buildEduCard(edu)));
@@ -174,7 +174,7 @@ function buildPage() {
   // ── ONLINE COURSES SECTION ────────────────────────────────
   if (onlineCourses && onlineCourses.length) {
     const sec = el('div', 'wshop-section');
-    sec.appendChild(sectionHeading('Self-Study', 'Online Courses'));
+    sec.appendChild(sectionHeading('Self-study', 'Online courses'));
 
     const card = el('div', 'wshop-small-card');
     const list = el('div', 'wshop-small-list');
@@ -219,8 +219,8 @@ function buildPage() {
           imgWraps.push(imgWrap);
         };
 
-        if (course.progressImage) makeToggle('Course Progress', 'fa-bars-progress', course.progressImage);
-        if (course.examImage)     makeToggle('Exam Results',    'fa-file-lines',    course.examImage);
+        if (course.progressImage) makeToggle('Course progress', 'fa-bars-progress', course.progressImage);
+        if (course.examImage)     makeToggle('Exam results',    'fa-file-lines',    course.examImage);
 
         item.appendChild(btnRow);
         imgWraps.forEach(w => item.appendChild(w));

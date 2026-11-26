@@ -77,7 +77,6 @@ function populateHero() {
   // Text side
   const text = el('div', 'hero-text fade-up');
   text.innerHTML = `
-    <p class="hero-greeting">Hello, I'm</p>
     <h1 class="hero-name">${name}</h1>
     <div class="hero-divider"></div>
     <p class="hero-role">${role}</p>
@@ -149,7 +148,7 @@ function populateAbout() {
   const { cv, cvFrench } = PORTFOLIO.identity;
 
   const container = el('div', 'container');
-  container.appendChild(sectionHeading('Introduction', 'About Me'));
+  container.appendChild(sectionHeading('Introduction', 'About me'));
 
   const body = el('div', 'about-text fade-up');
 
@@ -166,12 +165,12 @@ function populateAbout() {
   const btnCVFr = document.createElement('a');
   btnCVFr.href = cvFrench;
   btnCVFr.target = '_blank';
-  btnCVFr.className = 'btn-primary';
+  btnCVFr.className = 'btn-secondary';
   btnCVFr.textContent = 'View CV (FR)';
 
   const btnSummary = document.createElement('button');
   btnSummary.className = 'btn-secondary';
-  btnSummary.textContent = 'CV Summary';
+  btnSummary.textContent = 'CV summary';
   btnSummary.addEventListener('click', openCVModal);
 
   cta.appendChild(btnCV);
@@ -208,7 +207,7 @@ function buildCVModal() {
   box.appendChild(closeBtn);
 
   const header = el('div', 'modal-header');
-  header.appendChild(el('h2', 'modal-title', 'CV Summary'));
+  header.appendChild(el('h2', 'modal-title', 'CV summary'));
   box.appendChild(header);
 
   const grid = el('div', 'cv-summary-grid');
@@ -224,7 +223,7 @@ function buildCVModal() {
   });
   grid.appendChild(eduCard);
 
-  const workCard = buildCVCard('Work Experience');
+  const workCard = buildCVCard('Work experience');
   PORTFOLIO.workExperience.forEach(job => {
     const item = el('div', 'cv-summary-edu-item');
     item.appendChild(el('div', 'cv-summary-edu-school', job.role));
@@ -256,7 +255,7 @@ function buildCVModal() {
   grid.appendChild(langCard);
 
   // Row 3 — Soft Skills (full width)
-  const softCard = buildCVCard('Soft Skills');
+  const softCard = buildCVCard('Soft skills');
   softCard.classList.add('cv-summary-card--wide');
   const softTags = el('div', 'cv-summary-tags');
   PORTFOLIO.softSkills.forEach(s => softTags.appendChild(el('span', 'skill-tag', s)));
@@ -411,7 +410,7 @@ function populateExplore() {
   if (!section) return;
 
   const container = el('div', 'container');
-  container.appendChild(sectionHeading('Dive deeper', 'Explore More'));
+  container.appendChild(sectionHeading('Dive deeper', 'Explore more'));
 
   const grid = el('div', 'explore-grid fade-up');
 
@@ -562,13 +561,15 @@ function populateContact() {
   const grid = el('div', 'contact-grid fade-up');
 
   const contactItems = [
-    { icon: '✉', label: 'Email',    value: `<a href="mailto:${email}">${email}</a>` },
-    { icon: '↗', label: 'LinkedIn', value: `<a href="${linkedin}" target="_blank">${linkedinDisplay}</a>` },
+    { icon: 'fa-solid fa-envelope',  label: 'Email',    value: `<a href="mailto:${email}">${email}</a>` },
+    { icon: 'fa-brands fa-linkedin', label: 'LinkedIn', value: `<a href="${linkedin}" target="_blank" rel="noopener">${linkedinDisplay}</a>` },
   ];
 
   contactItems.forEach(item => {
     const card = el('div', 'contact-card');
-    card.appendChild(el('div', 'contact-icon', item.icon));
+    const iconBox = el('div', 'contact-icon');
+    iconBox.innerHTML = `<i class="${item.icon}"></i>`;
+    card.appendChild(iconBox);
     const info = el('div');
     info.appendChild(el('div', 'contact-label', item.label));
     const val = el('div', 'contact-value');
