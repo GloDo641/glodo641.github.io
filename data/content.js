@@ -61,16 +61,18 @@ const PORTFOLIO = {
   // ── SKILLS ────────────────────────────────────────────────
   // Each entry is a directory-like category with a list of skills.
   skills: [
-    { category: "cloud/",          items: ["Microsoft Azure", "AWS", "Docker"] },
+    { category: "cloud/",          items: ["Microsoft Azure", "AWS", "Google Cloud"] },
+    { category: "containers/",     items: ["Docker", "Docker Compose", "Docker Swarm", "Kubernetes"] },
+    { category: "iac/",            items: ["Terraform", "Ansible"] },
     { category: "virtualization/", items: ["Proxmox", "VMware", "VirtualBox"] },
-    { category: "systems/",        items: ["Linux", "Windows Server", "NAS / Storage", "RAID", "Computer & Server Hardware"] },
-    { category: "networking/",     items: ["Cisco", "IT Infrastructure", "VPN", "DHCP", "Database Design"] },
-    { category: "programming/",    items: ["Java", "Python"] },
-    { category: "scripting/",      items: ["Bash", "PowerShell"] },
+    { category: "systems/",        items: ["Linux", "Windows Server", "TrueNAS", "NAS / Storage", "RAID", "Computer & Server Hardware", "Data Centre Layout & Build"] },
+    { category: "networking/",     items: ["Cisco", "OSPF", "ACL", "VPN", "DHCP", "IT Infrastructure"] },
+    { category: "monitoring/",     items: ["Zabbix", "SNMP"] },
+    { category: "data/",           items: ["Database Design", "MySQL"] },
+    { category: "code/",           items: ["Java", "Python", "Bash", "PowerShell", "Git"] },
     { category: "security/",       items: ["Risk Analysis", "Threat awareness", "Incident Response"] },
-    { category: "office/",         items: ["Microsoft Word", "Microsoft Excel", "Microsoft PowerPoint"] },
     { category: "management/",     items: ["SCRUM", "Resource Planning", "Documentation", "OKR / KPI / GTD"] },
-    { category: "other/",          items: ["Power Apps", "Power Automate"] }
+    { category: "other/",          items: ["Microsoft Word", "Microsoft Excel", "Microsoft PowerPoint", "Power Apps", "Power Automate", "n8n"] }
   ],
 
   // ── EXPLORE ───────────────────────────────────────────────

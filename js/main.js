@@ -283,16 +283,18 @@ function populateSkills() {
   const groups = el('div', 'skills-groups fade-up');
 
   const categoryMeta = {
-    'cloud/':          { label: 'Cloud',          icon: 'fa-solid fa-cloud'        },
-    'virtualization/': { label: 'Virtualization', icon: 'fa-solid fa-layer-group'  },
-    'systems/':        { label: 'Systems',        icon: 'fa-solid fa-server'       },
-    'networking/':  { label: 'Networking',  icon: 'fa-solid fa-network-wired'  },
-    'programming/': { label: 'Programming', icon: 'fa-solid fa-code'           },
-    'scripting/':   { label: 'Scripting',   icon: 'fa-solid fa-terminal'       },
-    'security/':    { label: 'Security',    icon: 'fa-solid fa-shield'         },
-    'office/':      { label: 'Office',      icon: 'fa-solid fa-briefcase'      },
-    'management/':  { label: 'Management',  icon: 'fa-solid fa-list-check'     },
-    'other/':       { label: 'Other',       icon: 'fa-solid fa-circle'         }
+    'cloud/':          { label: 'Cloud',                  icon: 'fa-solid fa-cloud'         },
+    'containers/':     { label: 'Containers',             icon: 'fa-solid fa-cubes'         },
+    'iac/':            { label: 'Infrastructure as Code', icon: 'fa-solid fa-file-code'     },
+    'virtualization/': { label: 'Virtualization',         icon: 'fa-solid fa-layer-group'   },
+    'systems/':        { label: 'Systems',                icon: 'fa-solid fa-server'        },
+    'networking/':     { label: 'Networking',             icon: 'fa-solid fa-network-wired' },
+    'monitoring/':     { label: 'Monitoring',             icon: 'fa-solid fa-chart-line'    },
+    'data/':           { label: 'Data',                   icon: 'fa-solid fa-database'      },
+    'code/':           { label: 'Code & Scripting',       icon: 'fa-solid fa-code'          },
+    'security/':       { label: 'Security',               icon: 'fa-solid fa-shield'        },
+    'management/':     { label: 'Management',             icon: 'fa-solid fa-list-check'    },
+    'other/':          { label: 'Other',                  icon: 'fa-solid fa-circle'        }
   };
 
   const cards = [];
