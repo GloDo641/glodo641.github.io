@@ -52,9 +52,8 @@ function buildNav() {
 
 /* ── SECTION HEADING ─────────────────────────────────────── */
 
-function sectionHeading(label, title) {
+function sectionHeading(title) {
   const wrap = el('div', 'section-heading');
-  wrap.appendChild(el('p',   'section-label', label));
   wrap.appendChild(el('h2',  'section-title', title));
   wrap.appendChild(el('div', 'section-rule'));
   return wrap;
@@ -140,7 +139,6 @@ function buildPage() {
   hero.appendChild(el('div', 'page-hero-overlay'));
 
   const heroInner = el('div', 'container page-hero-inner');
-  heroInner.appendChild(el('p',   'page-hero-label', 'Studies & growth'));
   heroInner.appendChild(el('h1',  'page-hero-title', 'Learning Path'));
   heroInner.appendChild(el('div', 'page-hero-rule'));
   heroInner.appendChild(el('p',   'page-hero-sub',   'Education, courses & self-study'));
@@ -163,7 +161,7 @@ function buildPage() {
   // ── EDUCATION SECTION ─────────────────────────────────────
   if (education && education.length) {
     const sec = el('div', 'wshop-section');
-    sec.appendChild(sectionHeading('Formal studies', 'Education'));
+    sec.appendChild(sectionHeading('Education'));
 
     const cards = el('div', 'wshop-cards');
     education.forEach(edu => cards.appendChild(buildEduCard(edu)));
@@ -174,7 +172,7 @@ function buildPage() {
   // ── ONLINE COURSES SECTION ────────────────────────────────
   if (onlineCourses && onlineCourses.length) {
     const sec = el('div', 'wshop-section');
-    sec.appendChild(sectionHeading('Self-study', 'Online courses'));
+    sec.appendChild(sectionHeading('Online courses'));
 
     const card = el('div', 'wshop-small-card');
     const list = el('div', 'wshop-small-list');

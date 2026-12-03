@@ -72,14 +72,6 @@ img { display: block; max-width: 100%; }
 .section:nth-child(even) { background: var(--surface-2); }
 
 /* ── SECTION HEADINGS ────────────────────────────────────── */
-.section-label {
-  font-size: 14px;
-  font-weight: 400;
-  color: var(--accent);
-  margin-bottom: 8px;
-  font-family: var(--font-mono);
-}
-
 .section-title {
   font-size: 2rem;
   font-weight: 600;
@@ -987,14 +979,6 @@ footer {
 }
 
 .page-hero-inner { position: relative; }
-
-.page-hero-label {
-  font-size: 14px;
-  font-weight: 400;
-  color: var(--accent);
-  margin-bottom: 12px;
-  font-family: var(--font-mono);
-}
 
 .page-hero-title {
   font-size: clamp(2.5rem, 5vw, 3.8rem);

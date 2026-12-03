@@ -519,7 +519,6 @@ function buildPage() {
   hero.appendChild(overlay);
 
   const heroInner = el('div', 'container page-hero-inner');
-  heroInner.appendChild(el('p',   'page-hero-label', 'What I built'));
   heroInner.appendChild(el('h1',  'page-hero-title', 'Projects'));
   heroInner.appendChild(el('div', 'page-hero-rule'));
   heroInner.appendChild(el('p',   'page-hero-sub',

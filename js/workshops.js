@@ -52,9 +52,8 @@ function buildNav() {
 
 /* ── SECTION HEADING ─────────────────────────────────────── */
 
-function sectionHeading(label, title) {
+function sectionHeading(title) {
   const wrap = el('div', 'section-heading');
-  wrap.appendChild(el('p',   'section-label', label));
   wrap.appendChild(el('h2',  'section-title', title));
   wrap.appendChild(el('div', 'section-rule'));
   return wrap;
@@ -117,7 +116,6 @@ function buildPage() {
   hero.appendChild(overlay);
 
   const heroInner = el('div', 'container page-hero-inner');
-  heroInner.appendChild(el('p',   'page-hero-label', 'External experience'));
   heroInner.appendChild(el('h1',  'page-hero-title', 'Workshops'));
   heroInner.appendChild(el('div', 'page-hero-rule'));
   heroInner.appendChild(el('p',   'page-hero-sub',   'Site visits, lectures & external talks'));
@@ -140,7 +138,7 @@ function buildPage() {
   // ── VISITS ────────────────────────────────────────────────
   if (visits && visits.length) {
     const sec = el('div', 'wshop-section');
-    sec.appendChild(sectionHeading('Places & events', 'Visits'));
+    sec.appendChild(sectionHeading('Visits'));
 
     const cards = el('div', 'wshop-cards');
     visits.forEach(v => {
@@ -160,7 +158,7 @@ function buildPage() {
 
   if (hasSpeakers || hasSmaller) {
     const sec = el('div', 'wshop-section');
-    sec.appendChild(sectionHeading('Guest lectures', 'External speakers'));
+    sec.appendChild(sectionHeading('External speakers'));
 
     const cards = el('div', 'wshop-cards');
 

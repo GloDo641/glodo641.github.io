@@ -27,9 +27,8 @@ function el(tag, cls, text) {
   return e;
 }
 
-function sectionHeading(label, title) {
+function sectionHeading(title) {
   const wrap = el('div', 'section-heading');
-  wrap.appendChild(el('p', 'section-label', label));
   wrap.appendChild(el('h2', 'section-title', title));
   wrap.appendChild(el('div', 'section-rule'));
   return wrap;
@@ -148,7 +147,7 @@ function populateAbout() {
   const { cv, cvFrench } = PORTFOLIO.identity;
 
   const container = el('div', 'container');
-  container.appendChild(sectionHeading('Introduction', 'About me'));
+  container.appendChild(sectionHeading('About me'));
 
   const body = el('div', 'about-text fade-up');
 
@@ -278,7 +277,7 @@ function populateSkills() {
   if (!section) return;
 
   const container = el('div', 'container');
-  container.appendChild(sectionHeading('What I know', 'Skills'));
+  container.appendChild(sectionHeading('Skills'));
 
   const groups = el('div', 'skills-groups fade-up');
 
@@ -412,7 +411,7 @@ function populateExplore() {
   if (!section) return;
 
   const container = el('div', 'container');
-  container.appendChild(sectionHeading('Dive deeper', 'Explore more'));
+  container.appendChild(sectionHeading('Explore more'));
 
   const grid = el('div', 'explore-grid fade-up');
 
@@ -445,7 +444,7 @@ function populateCertifications() {
   if (!section) return;
 
   const container = el('div', 'container');
-  container.appendChild(sectionHeading('Credentials', 'Certifications'));
+  container.appendChild(sectionHeading('Certifications'));
 
   let showingAll = false;
 
@@ -558,7 +557,7 @@ function populateContact() {
   const { email, linkedin, linkedinDisplay } = PORTFOLIO.identity;
 
   const container = el('div', 'container');
-  container.appendChild(sectionHeading('Get in touch', 'Contact'));
+  container.appendChild(sectionHeading('Contact'));
 
   const grid = el('div', 'contact-grid fade-up');
 
